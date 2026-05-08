@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunklexova_frontend=globalThis.webpackChunklexova_frontend||[]).push([[667],{6667(a,e,l){l.r(e),l.d(e,{default:()=>n.Subscription});var n=l(2756)}}]);

@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunklexova_frontend=globalThis.webpackChunklexova_frontend||[]).push([[19],{8019(a,e,l){l.r(e),l.d(e,{default:()=>n.AdminLawyers});var n=l(1242)}}]);
